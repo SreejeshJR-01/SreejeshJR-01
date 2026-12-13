@@ -11,7 +11,11 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<img src="./assets/stats.svg" width="100%" alt="GitHub stats, December 2026 snapshot: 5 repositories, 13 commits, 4 languages, on GitHub since 2025. Languages by code size: JavaScript 36.8%, CSS 22.4%, Dart 21.0%, TypeScript 19.8%" />
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats, updated 13 Dec 2026: 5 repositories, 13 commits, 4 languages, on GitHub since 2025. Languages by code size: JavaScript 36.9%, CSS 22.6%, Dart 21.1%, TypeScript 19.4%" />
+
+<br /><br />
+
+<img src="./assets/contrib.svg" width="100%" alt="Contribution calendar for the last year, with an animated snake crossing the grid" />
 
 <br /><br />
 
