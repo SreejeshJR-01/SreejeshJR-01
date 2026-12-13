@@ -11,7 +11,13 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h3>TECH STACK</h3>
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats, December 2026 snapshot: 5 repositories, 13 commits, 4 languages, on GitHub since 2025. Languages by code size: JavaScript 36.8%, CSS 22.4%, Dart 21.0%, TypeScript 19.8%" />
+
+<br /><br />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<br /><br />
 
 <img src="./assets/stack-web.svg" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS" />
 
