@@ -81,6 +81,7 @@ def gather():
     q = 'query($l:String!){user(login:$l){createdAt contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}'
     u = api("/graphql", {"query": q, "variables": {"l": LOGIN}})["data"]["user"]
     return {
+        "owner": owner,
         "repos": len(repos),
         "commits": commits,
         "langs": [(k, round(100 * v / total, 1)) for k, v in top],
@@ -180,7 +181,14 @@ def contrib_svg(cal, stamp):
 if __name__ == "__main__":
     d = gather()
     stamp = datetime.date.today().strftime("%d %b %Y").upper()
-    for name, (svg, label) in {"stats": stats_svg(d, stamp), "contrib": contrib_svg(d["cal"], stamp)}.items():
+    cards = {"contrib": contrib_svg(d["cal"], stamp)}
+    if d["owner"] or os.environ.get("STATS_PUBLIC_ONLY"):
+        cards["stats"] = stats_svg(d, stamp)
+    else:
+        # Without the owner's token only public repositories are visible, which would
+        # shrink the numbers, so the stats card is left as it is.
+        print("stats -> skipped (no owner token; add a STATS_TOKEN secret to refresh it)")
+    for name, (svg, label) in cards.items():
         with open(os.path.join(OUT, name + ".svg"), "w") as fh:
             fh.write(svg)
         print(name, "->", label)
