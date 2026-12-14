@@ -23,11 +23,7 @@
 
 <br /><br />
 
-<img src="./assets/stack-web.svg" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS" />
-
-<br /><br />
-
-<img src="./assets/stack-mobile.svg" alt="Flutter, Dart, Git, GitHub, Postman, VS Code" />
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: React, Next.js, TypeScript, JavaScript, Tailwind, Vite, HTML, CSS, Flutter, Dart, Git, GitHub, Postman, VS Code" />
 
 <br /><br />
 
@@ -37,6 +33,12 @@
 
 <a href="https://github.com/SreejeshJR-01/Chatapp">
   <img src="./assets/chatapp.svg" width="100%" alt="Featured project: Chatapp — a real-time chat app in Flutter for customers and vendors, with role-based login, real-time messaging over Socket.IO, file sharing, and MVVM with BLoC" />
+</a>
+
+<br /><br />
+
+<a href="mailto:sreejesh01@gmail.com">
+  <img src="./assets/contact.svg" width="100%" alt="Contact: let’s talk — email sreejesh01@gmail.com" />
 </a>
 
 <br /><br />
