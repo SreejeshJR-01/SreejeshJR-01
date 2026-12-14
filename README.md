@@ -11,7 +11,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<img src="./assets/stats.svg" width="100%" alt="GitHub stats, updated 13 Dec 2026: 5 repositories, 13 commits, 4 languages, on GitHub since 2025. Languages by code size: JavaScript 36.9%, CSS 22.6%, Dart 21.1%, TypeScript 19.4%" />
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats: repositories, commits, languages, and a breakdown of languages by code size" />
 
 <br /><br />
 
