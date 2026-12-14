@@ -37,6 +37,15 @@
 
 <br /><br />
 
+<img src="./assets/project-web.svg" width="49%" alt="Corporate website (private repo): marketing site for a construction company, with scroll animations, a quote flow and built-in SEO. Built with Next.js, TypeScript, Tailwind and GSAP" />
+<img src="./assets/project-dash.svg" width="49%" alt="Admin dashboard (private repo): back-office app for managing bookings, businesses, enquiries, roles and analytics reports. Built with React, Vite and React Router" />
+
+<br /><br />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<br /><br />
+
 <a href="mailto:sreejesh01@gmail.com">
   <img src="./assets/contact.svg" width="100%" alt="Contact: let’s talk — email sreejesh01@gmail.com" />
 </a>
