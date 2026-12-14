@@ -4,12 +4,9 @@
 
 <br /><br />
 
-<picture><img src="./assets/web.svg" width="49%" alt="Web development: fast, responsive sites and dashboards with React, Next.js, TypeScript and Tailwind" /></picture>
-<picture><img src="./assets/mobile.svg" width="49%" alt="Mobile development: cross-platform apps with Flutter, Dart, BLoC and Socket.IO" /></picture>
+<picture><img src="./assets/divider.svg" width="100%" alt="" /></picture>
 
 <br /><br />
-
-<picture><img src="./assets/divider.svg" width="100%" alt="" /></picture>
 
 <picture><img src="./assets/stats.svg" width="100%" alt="GitHub stats: repositories, commits, languages, and a breakdown of languages by code size" /></picture>
 
